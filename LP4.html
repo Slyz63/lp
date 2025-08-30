@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【Old Green監修】行列ができる店のWeb戦略プロデュース</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans JP', sans-serif; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; background-color: #F8FAFC; word-break: keep-all; }
+        .font-inter { font-family: 'Inter', sans-serif; }
+        .bg-brand-dark { background-color: #0F172A; }
+        .text-brand-green { color: #16A34A; }
+        .cta-button {
+            background-color: #06C755;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .cta-button:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px rgba(6, 199, 85, 0.4);
+        }
+        .reveal { opacity: 0; transform: translateY(50px); transition: opacity 1s cubic-bezier(0.25, 1, 0.5, 1), transform 1s cubic-bezier(0.25, 1, 0.5, 1); }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+        .hero-bg-shape {
+            position: absolute; top: 50%; left: 50%; width: 1200px; height: 1200px;
+            background: radial-gradient(circle, rgba(220, 252, 231, 0.7) 0%, rgba(248, 250, 252, 0) 60%);
+            transform: translate(-50%, -50%); z-index: 0;
+        }
+        details > summary { list-style: none; }
+        details > summary::-webkit-details-marker { display: none; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-700">
+
+    <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-gray-200">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <p class="text-2xl font-bold font-inter text-gray-900">Snapria</p>
+            <a href="https://line.me/R/ti/p/@YOUR_LINE_ID" target="_blank" class="cta-button text-white px-6 py-2.5 rounded-full font-bold text-sm hidden sm:inline-flex items-center gap-2">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M20.8,3.5H3.2C2.1,3.5,1.2,4.4,1.2,5.5v10c0,1.1,0.9,2,2,2h1.5v2.8c0,0.6,0.7,0.9,1.1,0.5l2.9-2.9h12.1c1.1,0,2-0.9,2-2v-10C22.8,4.4,21.9,3.5,20.8,3.5z M7.8,12.8c-0.8,0-1.5-0.7-1.5-1.5s0.7-1.5,1.5-1.5s1.5,0.7,1.5,1.5S8.6,12.8,7.8,12.8z M12,12.8c-0.8,0-1.5-0.7-1.5-1.5s0.7-1.5,1.5-1.5s1.5,0.7,1.5,1.5S12.8,12.8,12,12.8z M16.2,12.8c-0.8,0-1.5-0.7-1.5-1.5s0.7-1.5,1.5-1.5s1.5,0.7,1.5,1.5S17,12.8,16.2,12.8z"/></svg>
+                LINEで無料相談
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="relative pt-20 pb-24 md:pt-28 md:pb-32 overflow-hidden">
+            <div class="hero-bg-shape"></div>
+            <div class="container mx-auto px-6 relative z-10">
+                <div class="max-w-4xl text-center mx-auto">
+                    <p class="text-lg font-bold text-gray-600">駅から遠くても行列が絶えない、話題の古着屋</p>
+                    <h1 class="mt-2 text-4xl md:text-6xl font-black text-gray-900 leading-tight">
+                        <span class="text-brand-green">”Old Green”の集客ノウハウ</span>で<br>あなたのサイトをプロデュース
+                    </h1>
+                    <p class="mt-6 text-lg md:text-xl text-gray-600 max-w-2xl mx-auto">
+                        Webサイトは、ただ作るだけでは意味がありません。<br>
+                        熱狂的なファンを生み出し、<span class="font-bold">お客様が自然と集まる「仕組み」</span>を構築します。
+                    </p>
+                    <div class="mt-10">
+                        <a href="https://line.me/R/ti/p/@YOUR_LINE_ID" target="_blank" class="cta-button inline-flex items-center justify-center gap-3 text-white px-10 py-4 rounded-full text-lg font-bold shadow-lg">
+                            <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor"><path d="M20.8,3.5H3.2C2.1,3.5,1.2,4.4,1.2,5.5v10c0,1.1,0.9,2,2,2h1.5v2.8c0,0.6,0.7,0.9,1.1,0.5l2.9-2.9h12.1c1.1,0,2-0.9,2-2v-10C22.8,4.4,21.9,3.5,20.8,3.5z M7.8,12.8c-0.8,0-1.5-0.7-1.5-1.5s0.7-1.5,1.5-1.5s1.5,0.7,1.5,1.5S8.6,12.8,7.8,12.8z M12,12.8c-0.8,0-1.5-0.7-1.5-1.5s0.7-1.5,1.5-1.5s1.5,0.7,1.5,1.5S12.8,12.8,12,12.8z M16.2,12.8c-0.8,0-1.5-0.7-1.5-1.5s0.7-1.5,1.5-1.5s1.5,0.7,1.5,1.5S17,12.8,16.2,12.8z"/></svg>
+                            LINEで話を聞いてみる
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="py-20 md:py-28 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-12 items-center reveal">
+                    <div>
+                        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 leading-relaxed">
+                            なぜ、”Old Green”は<br>行列ができるのか？
+                        </h2>
+                        <p class="mt-6 text-gray-600">はじめまして。「Old Green」代表の山田です。私がこのWebプロデュース事業を始めたのには理由があります。それは、素晴らしい商品やサービスを持っているのに、その魅力を伝えきれず、お客様に届いていないビジネスがあまりにも多いと感じたからです。</p>
+                        <p class="mt-4 text-gray-600">実店舗もWebサイトも本質は同じ。お客様との絆を育み、ファンになってもらうこと。私たちが「Old Green」で培った、熱狂を生み出すオンライン戦略の全てを、あなたのビジネスに注ぎ込みます。</p>
+                        <p class="mt-6 font-bold text-gray-900">「Old Green」代表 / Webプロデューサー<br>山田 太郎</p>
+                    </div>
+                    <div class="space-y-6">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Old Green 代表" class="rounded-lg shadow-xl w-full h-80 object-cover">
+                        <img src="https://images.unsplash.com/photo-1556742111-a3297a0d5412?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Old Green 店舗" class="rounded-lg shadow-xl w-full h-64 object-cover">
+                    </div>
+                </div>
+                <div class="mt-12 text-center reveal">
+                    <a href="https://line.me/R/ti/p/@YOUR_LINE_ID" target="_blank" class="cta-button inline-flex items-center justify-center gap-3 text-white px-10 py-4 rounded-full text-lg font-bold shadow-lg">
+                        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor"><path d="M20.8,3.5H3.2C2.1,3.5,1.2,4.4,1.2,5.5v10c0,1.1,0.9,2,2,2h1.5v2.8c0,0.6,0.7,0.9,1.1,0.5l2.9-2.9h12.1c1.1,0,2-0.9,2-2v-10C22.8,4.4,21.9,3.5,20.8,3.5z M7.8,12.8c-0.8,0-1.5-0.7-1.5-1.5s0.7-1.5,1.5-1.5s1.5,0.7,1.5,1.5S8.6,12.8,7.8,12.8z M12,12.8c-0.8,0-1.5-0.7-1.5-1.5s0.7-1.5,1.5-1.5s1.5,0.7,1.5,1.5S12.8,12.8,12,12.8z M16.2,12.8c-0.8,0-1.5-0.7-1.5-1.5s0.7-1.5,1.5-1.5s1.5,0.7,1.5,1.5S17,12.8,16.2,12.8z"/></svg>
+                        LINEで話を聞いてみる
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 md:py-28 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-3xl mx-auto reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 leading-relaxed">
+                        ”Old Green”のノウハウを凝縮した<br><span class="text-brand-green">Webサイト制作・集客支援</span>
+                    </h2>
+                </div>
+                <div class="mt-16 space-y-12">
+                     <div class="grid md:grid-cols-2 gap-12 items-center reveal">
+                        <img src="https://images.unsplash.com/photo-1559526324-c1f275fbfa32?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3" alt="ファン化戦略" class="rounded-lg shadow-lg h-80 w-full object-cover">
+                        <div>
+                            <span class="font-bold text-brand-green">STEP 01</span>
+                            <h3 class="mt-2 text-2xl font-bold text-gray-900">熱狂的ファンを作るブランド戦略</h3>
+                            <p class="mt-4 text-gray-600">貴社の強み、ターゲット顧客、事業目標を深く理解し、「行列のできる」ブランドの核を定義。誰に、何を、どのように伝えればファンになるのか。唯一無二のWeb戦略を設計します。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-12 text-center reveal">
+                    <a href="https://line.me/R/ti/p/@YOUR_LINE_ID" target="_blank" class="cta-button inline-flex items-center justify-center gap-3 text-white px-10 py-4 rounded-full text-lg font-bold shadow-lg">
+                        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor"><path d="M20.8,3.5H3.2C2.1,3.5,1.2,4.4,1.2,5.5v10c0,1.1,0.9,2,2,2h1.5v2.8c0,0.6,0.7,0.9,1.1,0.5l2.9-2.9h12.1c1.1,0,2-0.9,2-2v-10C22.8,4.4,21.9,3.5,20.8,3.5z M7.8,12.8c-0.8,0-1.5-0.7-1.5-1.5s0.7-1.5,1.5-1.5s1.5,0.7,1.5,1.5S8.6,12.8,7.8,12.8z M12,12.8c-0.8,0-1.5-0.7-1.5-1.5s0.7-1.5,1.5-1.5s1.5,0.7,1.5,1.5S12.8,12.8,12,12.8z M16.2,12.8c-0.8,0-1.5-0.7-1.5-1.5s0.7-1.5,1.5-1.5s1.5,0.7,1.5,1.5S17,12.8,16.2,12.8z"/></svg>
+                        LINEで話を聞いてみる
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Flow Section -->
+        <section class="py-20 md:py-28 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-3xl mx-auto reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 leading-relaxed">
+                        ご相談からWebサイト公開までの流れ
+                    </h2>
+                    <p class="mt-6 text-lg text-gray-600">お客様との対話を何よりも大切にしています。専門知識は一切不要ですので、まずはお気軽にご相談ください。</p>
+                </div>
+                <div class="mt-20 max-w-2xl mx-auto">
+                    <div class="relative">
+                        <div class="absolute left-6 h-full border-l-2 border-dashed border-gray-300"></div>
+                        <div class="flex items-start gap-6 mb-12 reveal">
+                            <div class="flex-shrink-0 w-12 h-12 bg-brand-green text-white rounded-full flex items-center justify-center font-bold text-xl z-10">1</div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900">LINEで無料相談</h3>
+                                <p class="mt-2 text-gray-600">まずはLINEで友だち追加いただき、貴社の現状やWebサイトで実現したいことなど、どんなことでもお気軽にお聞かせください。</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-6 mb-12 reveal">
+                            <div class="flex-shrink-0 w-12 h-12 bg-brand-green text-white rounded-full flex items-center justify-center font-bold text-xl z-10">2</div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900">オンラインヒアリング（無料）</h3>
+                                <p class="mt-2 text-gray-600">事業の課題や目標をより深く理解するため、オンラインで30分〜1時間ほどお話を伺います。私たちが提供できる価値についてもお話しします。</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-6 mb-12 reveal">
+                            <div class="flex-shrink-0 w-12 h-12 bg-brand-green text-white rounded-full flex items-center justify-center font-bold text-xl z-10">3</div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900">ご提案・お見積もり（無料）</h3>
+                                <p class="mt-2 text-gray-600">ヒアリング内容に基づき、貴社に最適なWeb戦略とサイト構成、そして明確なお見積もりをご提案します。もちろん、ここまでは一切費用はかかりません。</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-6 reveal">
+                            <div class="flex-shrink-0 w-12 h-12 bg-gray-800 text-white rounded-full flex items-center justify-center font-bold text-xl z-10">4</div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900">ご契約・制作開始</h3>
+                                <p class="mt-2 text-gray-600">ご提案内容にご納得いただけましたら、ご契約となります。ここから、行列のできるサイト制作プロジェクトが本格的にスタートします。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Voice Section -->
+        <section class="py-20 md:py-28 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-3xl mx-auto reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 leading-relaxed">
+                        お客様の声
+                    </h2>
+                </div>
+                <div class="mt-16 grid md:grid-cols-2 gap-8">
+                    <div class="bg-white p-8 rounded-lg border reveal">
+                        <p class="text-gray-600">Webサイト経由での新規売上が、公開後3ヶ月で月商300万円を突破。何より、私たちの商品の魅力がお客様に伝わるようになったのが嬉しいです。</p>
+                        <p class="mt-6 font-bold text-gray-900">アパレルブランド オーナー様</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg border reveal">
+                        <p class="text-gray-600">専門的な内容も丁寧に説明してくれ、二人三脚で進めている感覚でした。大手セレクトショップからの問い合わせも入るようになり、ブランドの信頼性が上がったと実感しています。</p>
+                        <p class="mt-6 font-bold text-gray-900">雑貨ブランド 代表様</p>
+                    </div>
+                </div>
+                <div class="mt-12 text-center reveal">
+                    <a href="https://line.me/R/ti/p/@YOUR_LINE_ID" target="_blank" class="cta-button inline-flex items-center justify-center gap-3 text-white px-10 py-4 rounded-full text-lg font-bold shadow-lg">
+                        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor"><path d="M20.8,3.5H3.2C2.1,3.5,1.2,4.4,1.2,5.5v10c0,1.1,0.9,2,2,2h1.5v2.8c0,0.6,0.7,0.9,1.1,0.5l2.9-2.9h12.1c1.1,0,2-0.9,2-2v-10C22.8,4.4,21.9,3.5,20.8,3.5z M7.8,12.8c-0.8,0-1.5-0.7-1.5-1.5s0.7-1.5,1.5-1.5s1.5,0.7,1.5,1.5S8.6,12.8,7.8,12.8z M12,12.8c-0.8,0-1.5-0.7-1.5-1.5s0.7-1.5,1.5-1.5s1.5,0.7,1.5,1.5S12.8,12.8,12,12.8z M16.2,12.8c-0.8,0-1.5-0.7-1.5-1.5s0.7-1.5,1.5-1.5s1.5,0.7,1.5,1.5S17,12.8,16.2,12.8z"/></svg>
+                        LINEで話を聞いてみる
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="py-20 md:py-28 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-3xl mx-auto reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 leading-relaxed">
+                        よくあるご質問
+                    </h2>
+                </div>
+                <div class="mt-16 max-w-3xl mx-auto space-y-4">
+                    <details class="bg-white p-6 rounded-lg reveal border" open>
+                        <summary class="font-bold text-lg cursor-pointer flex justify-between items-center">
+                            本当に初期費用０円ですか？
+                            <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </summary>
+                        <p class="mt-4 text-gray-600">はい、Webサイト制作に関する初期費用は一切いただきません。サーバー代やドメイン代、サイトの保守管理を含んだ月額費用のみでご利用いただけます。※一部プランを除く</p>
+                    </details>
+                    <details class="bg-white p-6 rounded-lg reveal border">
+                        <summary class="font-bold text-lg cursor-pointer flex justify-between items-center">
+                           制作期間はどのくらいかかりますか？
+                           <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </summary>
+                        <p class="mt-4 text-gray-600">サイトの規模や機能にもよりますが、平均して1ヶ月〜2ヶ月程度で公開となります。お客様のビジネスの状況に合わせて、最適なスケジュールをご提案します。</p>
+                    </details>
+                    <details class="bg-white p-6 rounded-lg reveal border">
+                        <summary class="font-bold text-lg cursor-pointer flex justify-between items-center">
+                           制作後のサポートはありますか？
+                           <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </summary>
+                        <p class="mt-4 text-gray-600">はい。サイト公開後も、継続的な集客支援や分析、改善提案など、ビジネスの成長を支えるためのサポートプランをご用意しています。お気軽にご相談ください。</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Closing CTA Section -->
+        <section id="contact-form" class="py-20 md:py-28 bg-brand-dark">
+            <div class="container mx-auto px-6 text-center">
+                 <div class="max-w-3xl mx-auto reveal">
+                    <h2 class="text-4xl md:text-5xl font-black text-white">
+                       さあ、熱狂的なファンを<br>一緒に作りましょう。
+                    </h2>
+                    <p class="mt-6 text-lg text-gray-300">
+                        もう集客に悩むのは終わりにしませんか？<br>
+                        <span class="font-bold text-green-500">価値が正しく伝われば、お客様は自然と集まります。</span>
+                    </p>
+                </div>
+                <div class="mt-12 max-w-xl mx-auto bg-white text-gray-800 p-8 rounded-lg shadow-2xl reveal">
+                    <h3 class="text-2xl font-bold text-gray-900">LINEでかんたん無料相談</h3>
+                    <p class="mt-2 text-gray-600">下のボタンから友だち追加して、メッセージをお送りください。</p>
+                    <img src="https://placehold.co/200x200/ffffff/cccccc?text=LINE+QR+Code" alt="LINE QRコード" class="mx-auto mt-6">
+                    <div class="mt-6">
+                        <a href="https://line.me/R/ti/p/@YOUR_LINE_ID" target="_blank" class="cta-button inline-flex items-center justify-center gap-3 w-full text-white px-8 py-4 rounded-md text-lg font-bold shadow-lg">
+                            <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor"><path d="M20.8,3.5H3.2C2.1,3.5,1.2,4.4,1.2,5.5v10c0,1.1,0.9,2,2,2h1.5v2.8c0,0.6,0.7,0.9,1.1,0.5l2.9-2.9h12.1c1.1,0,2-0.9,2-2v-10C22.8,4.4,21.9,3.5,20.8,3.5z M7.8,12.8c-0.8,0-1.5-0.7-1.5-1.5s0.7-1.5,1.5-1.5s1.5,0.7,1.5,1.5S8.6,12.8,7.8,12.8z M12,12.8c-0.8,0-1.5-0.7-1.5-1.5s0.7-1.5,1.5-1.5s1.5,0.7,1.5,1.5S12.8,12.8,12,12.8z M16.2,12.8c-0.8,0-1.5-0.7-1.5-1.5s0.7-1.5,1.5-1.5s1.5,0.7,1.5,1.5S17,12.8,16.2,12.8z"/></svg>
+                            ”Old Green”のノウハウについて相談する
+                        </a>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-4">相談は無料です。無理な営業は一切いたしません。</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white py-8">
+        <div class="container mx-auto px-6 text-center text-sm text-gray-500">
+            <p class="font-bold text-lg text-gray-800 font-inter">Snapria (Produce by Old Green)</p>
+            <p class="mt-4">株式会社Snapria | プライバシーポリシー</p>
+            <p class="mt-1">&copy; 2025 Snapria. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const revealElements = document.querySelectorAll('.reveal');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+            revealElements.forEach(el => { observer.observe(el); });
+            const details = document.querySelectorAll('details');
+            details.forEach(detail => {
+                detail.addEventListener('toggle', function() {
+                    const svg = this.querySelector('summary svg');
+                    if (this.open) {
+                        svg.style.transform = 'rotate(180deg)';
+                    } else {
+                        svg.style.transform = 'rotate(0deg)';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
